@@ -643,6 +643,135 @@ test.for([
       track: "SNES Vanilla Lake 1",
     },
   },
+  /* Ver.1.9.0 - Free Update */
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Airship Fortress 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "5",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Airship Fortress 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Desert Hills 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "3",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Desert Hills 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/DK Pass 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "3",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "DK Pass 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Koopa Troopa Beach 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "5",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Koopa Troopa Beach 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Mario Bros. Circuit 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "3",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Mario Bros. Circuit 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Salty Salty Speedway 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "3",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Salty Salty Speedway 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Shy Guy Bazaar 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "3",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Shy Guy Bazaar 2",
+    },
+  },
+  {
+    source: import.meta.glob<string>("../../../assets/recognitions/raw/track/Wario Stadium 2.png", {
+      eager: true,
+      import: `default`,
+    }),
+    expected: {
+      coins: "00",
+      lap: "1",
+      laps: "3",
+      pause: false,
+      shrooms: "3",
+      time: "0:00.000",
+      timeYellow: false,
+      track: "Wario Stadium 2",
+    },
+  },
 ])("validate $source", async (params) => {
   await expectedRecognition(params, false);
 });
