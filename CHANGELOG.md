@@ -1,3 +1,11 @@
+## **1.5.0**&emsp;<sub><sup>2026-12-05 ([6314415...270993d](https://github.com/Lukinoh/mario-kart-world-time-trial-browser/compare/6314415f92a90392300a16a6fb6e6545b34616b2...270993d92cf2bb013e38a1f7fa9f93906bbf36c1?diff=split))</sup></sub>
+
+### Features
+
+- add support for mkw 1\.9\.0 and the eight remix maps ([6314415](https://github.com/Lukinoh/mario-kart-world-time-trial-browser/commit/6314415f92a90392300a16a6fb6e6545b34616b2))
+
+<br>
+
 ## **1.4.0**&emsp;<sub><sup>2026-09-10 ([f55bcf5...22dcb85](https://github.com/Lukinoh/mario-kart-world-time-trial-browser/compare/f55bcf5d07d16618417943ea0b6a350a4ffcba08...22dcb8535df7fb3bf7e82e4e3050f6c1485259b1?diff=split))</sup></sub>
 
 ### Features
